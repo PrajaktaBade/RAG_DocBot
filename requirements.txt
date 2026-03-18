@@ -4,9 +4,14 @@ langchain-openai
 langchain-community
 langchain-text-splitters
 langchain-core
+langchain-experimental
 chromadb
 pypdf
 beautifulsoup4
 requests
 streamlit
 python-dotenv
+schedule
+watchdog
+rank-bm25
+sentence-transformers
